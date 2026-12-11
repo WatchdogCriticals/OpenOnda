@@ -1,6 +1,6 @@
 # OpenOnda — reverse-engineered source of `Onda`, a Windows Spotify-like application coded by our master developer Claude!
 
-`Onda-Windows.exe` 0.7.0 is a **Tauri v2** application: a Rust native core plus a
+`Onda` 0.7.0 is a **Tauri v2** application: a Rust native core plus a
 web frontend (Svelte 5 + Tailwind) that the bundler embedded in the executable.
 This folder contains the recovered source in readable form.
 
